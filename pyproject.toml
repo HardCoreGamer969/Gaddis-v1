@@ -1,0 +1,20 @@
+[project]
+name = "gaddis-v1"
+version = "0.1.0"
+description = "Small transformer language model experiments for Python code"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "datasets>=5.0.0",
+    "numpy>=2.5.0",
+    "torch==2.11.0+cu128",
+    "tokenizers>=0.23.1",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true

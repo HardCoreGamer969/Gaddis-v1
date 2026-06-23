@@ -51,6 +51,17 @@ coverage.xml
 .pytest_cache/
 cover/
 
+# Model output
+out/
+
+# Local datasets and prepared training artifacts
+data/python_char/input*.txt
+data/python_char/*.bin
+data/python_char/meta.pkl
+data/python_bpe/*.bin
+data/python_bpe/meta.pkl
+data/python_bpe/tokenizer.json
+
 # Translations
 *.mo
 *.pot
